@@ -1,0 +1,54 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+.todocontainer{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 0 10px lightgray;
+    padding: 50px 25px;
+    width: 500px;
+}
+.todocontainer h1{
+    align-self: center;
+    font-size: 36px;
+    font-family: sans-serif;
+}
+.todocontainer input{
+    width: 100%;
+    padding: 10px;
+}
+.addbtn{
+    align-self: start;
+}
+.tasklist{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.task{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(240, 240, 240);
+    padding: 10px;
+}
+.task p{
+    font-size: 20px;
+    font-family: sans-serif;
+}
+.btnbox{
+    display: flex;
+    gap: 5px;
+}
+.btnbox button{
+    background-color: rgb(0, 89, 255);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 15px;
+}
